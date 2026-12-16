@@ -43,6 +43,8 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
 nav{display:flex;gap:clamp(12px,2.4vw,28px);font-size:14px;overflow-x:auto}
 nav a{text-decoration:none;white-space:nowrap;padding:12px 0}
 nav a:hover{color:var(--red)}
+@media(max-width:420px){.logo{font-size:17px}nav{gap:10px;font-size:13px}}
+@media(max-width:370px){.logo{font-size:15px}nav{gap:8px;font-size:12px}}
 @media(max-width:760px){nav .hide{display:none}}
 </style>
 <header><div class="wrap">
@@ -50,6 +52,7 @@ nav a:hover{color:var(--red)}
   <nav>
     <a href="#infos">À propos</a>
     <a href="#perso">Shootings</a>
+    <a href="#avis">Avis</a>
     <a href="#contact">Contact</a>
   </nav>
 </div></header>
